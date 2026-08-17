@@ -12,7 +12,7 @@ The objective of this project is to implement, evaluate, and benchmark multiple 
 * **Pre-processing**: 80-20 stratified train-test split, Z-score standard scaling applied for distance-based and linear algorithms.
 
 ## c. GitHub Repository Link
-`https://github.com/<YOUR_GITHUB_USERNAME>/<YOUR_REPO_NAME>`
+https://github.com/anuc7000/ml-assignment-2.git
 
 ---
 
